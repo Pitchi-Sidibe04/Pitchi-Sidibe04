@@ -8,17 +8,13 @@ Passionate about using technology to solve real-world problems and build practic
 
 ### Languages & Technologies
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="38" alt="Python" title="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="38" alt="SQL" title="SQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="38" alt="SQL Server" title="SQL Server"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="38" alt="Java" title="Java"/>
-</p>
-
-**Microsoft Ecosystem**
+### Languages & Technologies
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat&logo=powerautomate&logoColor=white" alt="Power Automate"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" alt="Python" title="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="36" alt="SQL" title="SQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" alt="Java" title="Java"/>
+  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="36" alt="Microsoft Excel" title="Microsoft Excel"/>
+  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="36" alt="Power BI" title="Power BI"/>
+  <img src="https://cdn.simpleicons.org/microsoftpowerautomate/0066FF" width="36" alt="Power Automate" title="Power Automate"/>
 </p>
