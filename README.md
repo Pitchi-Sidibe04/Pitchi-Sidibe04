@@ -33,3 +33,6 @@ Passionate about using technology to solve real-world problems and build practic
 A Java-based queue management system designed to improve customer service and operational efficiency in banking environments.
 
 🚀 **More projects coming soon...****
+### Connect
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/pitchi-sidibe/](https://www.linkedin.com/in/pitchi-sidibe/)">     \<img src="[https://cdn.simpleicons.org/linkedin/0A66C2](https://cdn.simpleicons.org/linkedin/0A66C2)" width="30" height="30" alt="LinkedIn" title="LinkedIn"/>   \</a>   \&nbsp;\&nbsp;   \<a href="[https://www.instagram.com/pitchi.sidibe/](https://www.instagram.com/pitchi.sidibe/)">     \<img src="[https://cdn.simpleicons.org/instagram/E4405F](https://cdn.simpleicons.org/instagram/E4405F)" width="30" height="30" alt="Instagram" title="Instagram"/>   \</a>   \&nbsp;\&nbsp;   \<a href="mailto\:SEU-EMAIL">     \<img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="30" height="30" alt="Email" title="Email"/>   \</a> \</p>
