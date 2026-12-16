@@ -11,9 +11,9 @@ Passionate about using technology to solve real-world problems and build practic
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="36" height="36" alt="MySQL" title="MySQL"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" height="36" alt="Java" title="Java"/>&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/PNG/Excel-Workbook.png" width="36" height="36" alt="Microsoft Excel" title="Microsoft Excel"/>&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg" width="36" height="36" alt="Microsoft Excel" title="Microsoft Excel"/>&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/PNG/Power-BI.png" width="36" height="36" alt="Power BI" title="Power BI"/>&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/PNG/Power-Automate-Colored.png" width="36" height="36" alt="Power Automate" title="Power Automate"/>&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/openai/FFFFFF" width="36" height="36" alt="AI" title="Artificial Intelligence"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/@withicons/core@latest/dist/svg/duo/brain-circuit.svg" width="36" height="36" alt="Artificial Intelligence" title="Artificial Intelligence"/>&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/sap" width="36" height="36" alt="SAP" title="SAP"/>
 </p>
