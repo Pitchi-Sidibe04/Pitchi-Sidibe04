@@ -35,4 +35,19 @@ A Java-based queue management system designed to improve customer service and op
 🚀 **More projects coming soon...****
 ### Connect
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/pitchi-sidibe/](https://www.linkedin.com/in/pitchi-sidibe/)">     \<img src="[https://cdn.simpleicons.org/linkedin/0A66C2](https://cdn.simpleicons.org/linkedin/0A66C2)" width="30" height="30" alt="LinkedIn" title="LinkedIn"/>   \</a>   \&nbsp;\&nbsp;   \<a href="[https://www.instagram.com/pitchi.sidibe/](https://www.instagram.com/pitchi.sidibe/)">     \<img src="[https://cdn.simpleicons.org/instagram/E4405F](https://cdn.simpleicons.org/instagram/E4405F)" width="30" height="30" alt="Instagram" title="Instagram"/>   \</a>   \&nbsp;\&nbsp;   \<a href="mailto\:SEU-EMAIL">     \<img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="30" height="30" alt="Email" title="Email"/>   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/pitchi-sidibe/">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="20" height="20" alt="LinkedIn" title="LinkedIn"/>
+    LinkedIn
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/pitchi.sidibe/">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="20" height="20" alt="Instagram" title="Instagram"/>
+    Instagram
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:SEU-EMAIL">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="20" height="20" alt="Email" title="Email"/>
+    Email
+  </a>
+</p>
