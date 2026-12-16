@@ -25,3 +25,11 @@ Passionate about using technology to solve real-world problems and build practic
 - IT Audit, Risk & Governance
 - Business Process Automation
 - Enterprise Systems (SAP)
+
+### Featured Projects
+
+📊 **[Sistema de Gestão de Filas (SGF)](https://github.com/Pitchi-Sidibe04/sistema-de-Gest-o-de-Filas)**
+
+A Java-based queue management system designed to improve customer service and operational efficiency in banking environments.
+
+🚀 **More projects coming soon...****
