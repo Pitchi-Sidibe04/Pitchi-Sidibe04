@@ -16,3 +16,12 @@ Passionate about using technology to solve real-world problems and build practic
   <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/PNG/Power-Automate-Colored.png" width="36" height="36" alt="Power Automate" title="Power Automate"/>&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/sap" width="36" height="36" alt="SAP" title="SAP"/>
 </p>
+
+### Areas of Interest
+
+- Data Analytics & Business Intelligence
+- Artificial Intelligence & Machine Learning
+- Cloud Computing
+- IT Audit, Risk & Governance
+- Business Process Automation
+- Enterprise Systems (SAP)
