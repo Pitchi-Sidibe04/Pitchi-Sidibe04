@@ -1,6 +1,6 @@
 # Pitchi Sidibe
 
-**`CData Analytics · Artificial Intelligence · Cloud Computing · IT Audit`**
+**`Data Analytics · Artificial Intelligence · Cloud Computing · IT Audit`**
 
 Passionate about using technology to solve real-world problems and build practical solutions."[Pitchi Sidibe](hhttps://www.linkedin.com/in/pitchi-sidibe)". 
 
